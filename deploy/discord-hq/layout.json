@@ -1,0 +1,67 @@
+{
+  "categories": [
+    {
+      "name": "🏠 Start",
+      "channels": [
+        {"name": "start", "topic": "Jak korzystać z serwera: który kanał do czego."}
+      ]
+    },
+    {
+      "name": "🤖 Agenci",
+      "channels": [
+        {
+          "name": "hermes",
+          "topic": "Rozmowa z Hermesem, bez @wzmianki.",
+          "free_response": true,
+          "prompt": "Kanał ogólny. Odpowiadaj po polsku, krótko i konkretnie."
+        },
+        {
+          "name": "zadania",
+          "topic": "Szybkie myśli i zadania. Wiadomość zaczynająca się od // to notatka do inbox/.",
+          "free_response": true,
+          "prompt": "Kanał zadań. Wiadomość zaczynająca się od // to notatka: zapisz ją jako notatkę do inbox/ (jeśli masz dostęp do vaultu) i nic więcej nie rób. Zadań z owner: me nie zaczynaj. Nie czytaj notatek z privacy: private, chyba że działasz na lokalnym modelu. Nie wymyślaj faktów o klientach, przychodach ani wynikach."
+        },
+        {
+          "name": "coach",
+          "topic": "Coach omarchy-hq: jedna rzecz na tydzień.",
+          "free_response": true,
+          "skills": ["omarchy-hq-mentor"],
+          "prompt": "Kanał coacha. Trzymaj się planu: jedna rzecz na tydzień, z testem na zrobione."
+        },
+        {
+          "name": "research",
+          "topic": "Dłuższe pytania badawcze; każde w osobnym wątku. Oznacz @Hermes.",
+          "prompt": "Kanał researchu. Porównuj źródła, podawaj linki, kończ krótkim wnioskiem."
+        }
+      ]
+    },
+    {
+      "name": "📣 Powiadomienia",
+      "channels": [
+        {
+          "name": "cron",
+          "topic": "Wyniki zadań cron Hermesa (kanał domowy).",
+          "home": true
+        },
+        {
+          "name": "n8n",
+          "topic": "Powiadomienia z workflowów n8n (webhook).",
+          "webhook": "n8n",
+          "ignored": true
+        },
+        {
+          "name": "github",
+          "topic": "PR-y, CI i pushe z repozytoriów (webhook GitHuba).",
+          "webhook": "github",
+          "ignored": true
+        },
+        {
+          "name": "alerty",
+          "topic": "Alerty z workstation i skryptów (webhook).",
+          "webhook": "alerty",
+          "ignored": true
+        }
+      ]
+    }
+  ]
+}
